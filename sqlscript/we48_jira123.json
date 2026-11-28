@@ -1,0 +1,17 @@
+{
+	"name": "we48_jira123",
+	"properties": {
+		"content": {
+			"query": "select 'welcome ' as msg;",
+			"metadata": {
+				"language": "sql"
+			},
+			"currentConnection": {
+				"databaseName": "master",
+				"poolName": "Built-in"
+			},
+			"resultLimit": 5000
+		},
+		"type": "SqlQuery"
+	}
+}
